@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digital Market BD</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f3f5;color:#18212b;font-family:Arial,sans-serif}.app{max-width:520px;margin:auto;padding:16px 15px 85px}.head{display:flex;align-items:center;gap:12px;margin:8px 3px 20px}.logo{background:#2697df;color:white;border-radius:15px;padding:13px;font-weight:bold}.muted{color:#89919a;font-size:13px}.balance{background:linear-gradient(120deg,#168bd9,#49afe9);color:white;border-radius:19px;padding:20px}.amount{font-size:30px;font-weight:bold;margin-top:8px}.progress,.card,.task{background:white;border-radius:17px;padding:15px;margin-top:12px}.progress,.task{display:flex;align-items:center;gap:12px}.grow{flex:1}.icon{background:#e4f3ff;border-radius:50%;padding:12px;font-size:20px}.section{font-size:19px;font-weight:bold;margin:23px 2px 10px}.task b{display:block;margin-bottom:5px}.reward{color:#229e68;font-weight:bold;font-size:13px}button{border:0;border-radius:20px;background:#2697df;color:white;padding:10px 14px;font-weight:bold}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:white;border-radius:16px;padding:15px}.stat b{display:block;font-size:21px;margin-top:5px}.page{display:none}.page.active{display:block}.nav{position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid #ddd;display:flex;justify-content:space-around;padding:10px 2px}.nav button{background:none;color:#9299a1;padding:3px 7px;font-size:11px}.nav button.active{color:#168bd9}.nav span{display:block;font-size:21px;margin-bottom:3px}.note{font-size:12px;color:#89919a;line-height:1.5}
+</style></head>
+<body><main class="app">
+<header class="head"><div class="logo">DM</div><div><b>Digital Market BD</b><div class="muted">ডিজিটাল পণ্য ও সেবার মার্কেটপ্লেস</div></div></header>
+<section id="home" class="page active">
+<div class="balance"><div class="muted" style="color:#e8f5ff">আপনার ডেমো ব্যালেন্স</div><div class="amount">৳0.00</div><div class="muted" style="color:#e8f5ff">পেমেন্ট ব্যবস্থা এখনো সংযুক্ত নয়</div></div>
+<div class="progress"><div class="icon">⏳</div><div class="grow"><b>আপনার যাত্রা শুরু করুন</b><div class="muted">প্রোফাইল সেটআপ সম্পূর্ণ করুন</div></div><button onclick="msg('প্রোফাইল ফিচার পরের ধাপে যুক্ত হবে')">শুরু</button></div>
+<div class="section">সেবা ও পণ্য খুঁজুন</div>
+<div class="task"><div class="icon">🎨</div><div class="grow"><b>ডিজিটাল ডিজাইন</b><div class="muted">টেমপ্লেট, ব্যানার ও গ্রাফিক্স</div></div><button onclick="page('services')">দেখুন</button></div>
+<div class="task"><div class="icon">🌐</div><div class="grow"><b>ওয়েবসাইট সেবা</b><div class="muted">ওয়েব ডিজাইন ও সেটআপ</div></div><button onclick="page('services')">দেখুন</button></div>
+<div class="task"><div class="icon">✉️</div><div class="grow"><b>ব্যবসায়িক ইমেইল সহায়তা</b><div class="muted">নিজস্ব ডোমেইনে ইমেইল সেটআপ</div></div><button onclick="page('services')">দেখুন</button></div>
+<div class="section">আপনার কার্যক্রম</div><div class="stats"><div class="stat"><div class="muted">অর্ডার</div><b>০</b></div><div class="stat"><div class="muted">রেফারেল</div><b>০</b></div></div>
+<p class="note">এটি প্রাথমিক ডেমো। অর্ডার, কমিশন, পেমেন্ট ও উত্তোলন চালু করতে নিরাপদ সার্ভার ও ডেটাবেস লাগবে।</p></section>
+<section id="services" class="page"><div class="section">ডিজিটাল পণ্য ও সেবা</div><div class="card"><b>মার্কেটপ্লেস ক্যাটালগ</b><p class="muted">এখানে অনুমোদিত ডিজিটাল পণ্য ও সেবা দেখা যাবে।</p></div><div class="task"><div class="icon">🖼️</div><div class="grow"><b>সোশ্যাল মিডিয়া ডিজাইন প্যাক</b><div class="muted">ডেমো তালিকা</div></div><button onclick="msg('অর্ডার ব্যবস্থা পরের ধাপে যুক্ত হবে')">বিস্তারিত</button></div><div class="task"><div class="icon">🧩</div><div class="grow"><b>ওয়েবসাইট টেমপ্লেট</b><div class="muted">ডেমো তালিকা</div></div><button onclick="msg('অর্ডার ব্যবস্থা পরের ধাপে যুক্ত হবে')">বিস্তারিত</button></div></section>
+<section id="balance" class="page"><div class="section">ব্যালেন্স</div><div class="card"><div class="muted">বর্তমান ব্যালেন্স</div><div class="amount" style="color:#2697df">৳0.00</div><p class="muted">পেমেন্ট ও উত্তোলন ব্যবস্থা এখনো যুক্ত হয়নি।</p></div></section>
+<section id="referrals" class="page"><div class="section">রেফারেল</div><div class="card"><b>বন্ধুদের আমন্ত্রণ জানান</b><p class="muted">বট সংযুক্ত হলে আপনার রেফারেল লিংক এখানে আসবে।</p><button onclick="msg('রেফারেল লিংক এখনো সংযুক্ত হয়নি')">লিংক কপি</button></div></section>
+<section id="profile" class="page"><div class="section">প্রোফাইল</div><div class="card"><b id="username">Telegram ব্যবহারকারী</b><p class="muted">Telegram পরিচিতি এখানে দেখানো হবে।</p></div></section>
+</main>
+<nav class="nav"><button class="active" data-id="home" onclick="page('home')"><span>⌂</span>হোম</button><button data-id="services" onclick="page('services')"><span>▣</span>সেবা</button><button data-id="balance" onclick="page('balance')"><span>▤</span>ব্যালেন্স</button><button data-id="referrals" onclick="page('referrals')"><span>♧</span>রেফারেল</button><button data-id="profile" onclick="page('profile')"><span>◎</span>প্রোফাইল</button></nav>
+<script>
+const tg=window.Telegram?.WebApp;if(tg){tg.ready();tg.expand();const u=tg.initDataUnsafe?.user;if(u)document.getElementById('username').textContent=u.first_name||'Telegram ব্যবহারকারী'}
+function page(id){document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.id===id))}
+function msg(t){if(tg?.showAlert)tg.showAlert(t);else alert(t)}
+</script></body></html>
